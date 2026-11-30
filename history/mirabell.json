@@ -166,5 +166,13 @@
     "type": "fair",
     "image": "food/food-01.jpg",
     "recycled": false
+  },
+  {
+    "id": "auto-20261130-dress",
+    "postedAt": "2026-11-30T01:01:02.512Z",
+    "theme": "dress",
+    "type": "fair",
+    "image": "dress/dress-02.jpg",
+    "recycled": false
   }
 ]
