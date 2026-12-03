@@ -174,5 +174,13 @@
     "type": "fair",
     "image": "dress/dress-02.jpg",
     "recycled": false
+  },
+  {
+    "id": "auto-20261203-plan-season-just",
+    "postedAt": "2026-12-03T01:01:11.344Z",
+    "theme": "venue",
+    "type": "plan",
+    "image": "venue/venue-03.jpg",
+    "recycled": false
   }
 ]

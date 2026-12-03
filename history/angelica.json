@@ -310,5 +310,13 @@
     "type": "top",
     "image": "dress/dress-01.jpg",
     "recycled": true
+  },
+  {
+    "id": "a-top-photo-maedori",
+    "postedAt": "2026-12-03T01:01:08.182Z",
+    "theme": "photo",
+    "type": "top",
+    "image": "photo/photo-exp20270430-04.jpg",
+    "recycled": true
   }
 ]
