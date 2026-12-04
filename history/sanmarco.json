@@ -358,5 +358,13 @@
     "type": "top",
     "image": "venue/venue-05.jpg",
     "recycled": true
+  },
+  {
+    "id": "sm-fair-tasting",
+    "postedAt": "2026-12-04T01:58:03.546Z",
+    "theme": "food",
+    "type": "fair",
+    "image": "food/food-02.jpg",
+    "recycled": true
   }
 ]
