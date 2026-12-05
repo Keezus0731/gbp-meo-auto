@@ -1511,5 +1511,29 @@
     "rating": 5,
     "repliedAt": "2026-11-29T10:31:00.359Z",
     "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqkvfLX12bdb3s5KLmqce1pI-saUVIbruYVeLICUHyXpC6mQHU4mtZn3YxNvaJzx6UPgk8Qnuw",
+    "rating": 5,
+    "repliedAt": "2026-12-05T10:49:17.421Z",
+    "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqlj5KByeNCZugu8jI_arL0M1bldxh-XF61dEkE3zW_AGwg8AOXznI4QkjTbuO9xzr7E6_q7Dw",
+    "rating": 5,
+    "repliedAt": "2026-12-05T10:49:18.084Z",
+    "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqnPjK2b3anIQgtOpAHnCJs3DhZ8GIVR2vQ0pRiB313paX7s7Orid-jS2HqgaA8fsNgvyHD59w",
+    "rating": 5,
+    "repliedAt": "2026-12-05T10:49:18.751Z",
+    "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqn4EWYR54F_23ANXSf7CoiuCSZZ9dIuK0lEbasTlBEvCrIWRKTQfJQv_PpCUt6MNvbpVRHODA",
+    "rating": 4,
+    "repliedAt": "2026-12-05T10:49:19.424Z",
+    "template": "positive"
   }
 ]
