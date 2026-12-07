@@ -182,5 +182,13 @@
     "type": "plan",
     "image": "venue/venue-03.jpg",
     "recycled": false
+  },
+  {
+    "id": "auto-20261207-small",
+    "postedAt": "2026-12-07T01:01:07.280Z",
+    "theme": "small",
+    "type": "plan",
+    "image": "small/small-01.jpg",
+    "recycled": false
   }
 ]

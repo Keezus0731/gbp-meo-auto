@@ -326,5 +326,13 @@
     "type": "top",
     "image": "food/food-05.jpg",
     "recycled": true
+  },
+  {
+    "id": "a-top-chapel-jinzen",
+    "postedAt": "2026-12-07T01:01:04.238Z",
+    "theme": "chapel",
+    "type": "top",
+    "image": "chapel/chapel-exp20270430-08.jpg",
+    "recycled": true
   }
 ]
