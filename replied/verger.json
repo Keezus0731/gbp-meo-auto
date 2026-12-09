@@ -506,5 +506,11 @@
     "rating": 3,
     "repliedAt": "2026-11-11T02:00:56.055Z",
     "template": "neutral"
+  },
+  {
+    "reviewId": "AbFvOqmQejaGPlz-ZxruUlC3g0t3rZ4tQXsEBUR-31Szr9ff9ew1068hXiOHqIfg74AhjHJ3-WtX",
+    "rating": 5,
+    "repliedAt": "2026-12-09T14:58:00.407Z",
+    "template": "positive"
   }
 ]
