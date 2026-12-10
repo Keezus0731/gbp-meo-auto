@@ -190,5 +190,13 @@
     "type": "plan",
     "image": "small/small-01.jpg",
     "recycled": false
+  },
+  {
+    "id": "auto-20261210-access",
+    "postedAt": "2026-12-10T01:01:08.327Z",
+    "theme": "access",
+    "type": "access",
+    "image": "access/access-01.jpg",
+    "recycled": false
   }
 ]

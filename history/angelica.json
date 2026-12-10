@@ -334,5 +334,13 @@
     "type": "top",
     "image": "chapel/chapel-exp20270430-08.jpg",
     "recycled": true
+  },
+  {
+    "id": "a-top-small-athome",
+    "postedAt": "2026-12-10T01:01:04.963Z",
+    "theme": "small",
+    "type": "top",
+    "image": "small/small-03.jpg",
+    "recycled": true
   }
 ]
