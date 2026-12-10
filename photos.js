@@ -15,6 +15,7 @@ if (!GBP_CLIENT_ID || !GBP_CLIENT_SECRET || !GBP_REFRESH_TOKEN) { console.error(
 const client = new OAuth2Client(GBP_CLIENT_ID, GBP_CLIENT_SECRET);
 client.setCredentials({ refresh_token: GBP_REFRESH_TOKEN });
 const monthJST = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 7);
+const todayJST = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const CATEGORY = { chapel: 'INTERIOR' }; // FOOD_AND_DRINK は結婚式場では使えない（400）ので料理は ADDITIONAL
 const ONLY = process.argv[2] || null; // テスト用：式場キーを1つ指定
 
@@ -48,6 +49,8 @@ function pick(files, used, n) {
 let fail = 0;
 for (const v of cfg.venues) {
   if (ONLY && v.key !== ONLY) continue;
+  // 契約終了日(until, JST)を過ぎた式場には写真を追加しない
+  if (v.until && todayJST > v.until) { console.log(`⏹ ${v.name}: 契約終了(${v.until})のため写真追加を停止`); continue; }
   const hp = path.join(DIR, 'photo-history', `${v.key}.json`);
   const hist = fs.existsSync(hp) ? readJson(hp) : [];
   if (hist.some((h) => h.month === monthJST)) { console.log(`⏭ ${v.name}: ${monthJST} は追加済み`); continue; }

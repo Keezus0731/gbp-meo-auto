@@ -15,31 +15,36 @@
       "key": "primrose",
       "name": "プリムローズ岡山",
       "locationParent": "accounts/100251145736403740058/locations/6959896544145872246",
-      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/primrose"
+      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/primrose",
+      "until": "2027-01-31"
     },
     {
       "key": "verger",
       "name": "ヴェルジェくらしき",
       "locationParent": "accounts/100251145736403740058/locations/12651558481311270473",
-      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/verger"
+      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/verger",
+      "until": "2027-01-31"
     },
     {
       "key": "nd-yokohama",
       "name": "ノートルダム横浜みなとみらい",
       "locationParent": "accounts/100251145736403740058/locations/5458214958999633331",
-      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/nd-yokohama"
+      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/nd-yokohama",
+      "until": "2027-01-31"
     },
     {
       "key": "sanmarco",
       "name": "アモーレヴォレ サンマルコ",
       "locationParent": "accounts/100251145736403740058/locations/17625506632478854938",
-      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/sanmarco"
+      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/sanmarco",
+      "until": "2027-01-31"
     },
     {
       "key": "angelica",
       "name": "アンジェリカノートルダム",
       "locationParent": "accounts/100251145736403740058/locations/6644114143985419236",
-      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/angelica"
+      "imageBase": "https://raw.githubusercontent.com/Keezus0731/gbp-meo-auto/main/images/angelica",
+      "until": "2027-01-31"
     },
     {
       "key": "duclass",
@@ -82,7 +87,8 @@
         "venue/venue-06.jpg",
         "venue/venue-07.jpg",
         "venue/venue-08.jpg"
-      ]
+      ],
+      "until": "2027-01-31"
     }
   ]
 }
