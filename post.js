@@ -49,8 +49,13 @@ async function postForVenue(v) {
   const bank = readJson(bankPath);
   const history = fs.existsSync(histPath) ? readJson(histPath) : [];
 
-  if (history.some((h) => jstDate(new Date(h.postedAt).getTime()) === todayJST)) {
-    console.log(`[${v.key}] 本日(${todayJST})は投稿済み → スキップ`);
+  // 二重投稿防止：前回投稿から48時間以内ならスキップ。
+  // 「同一JST日」だけで見ていると、GitHubのスケジュール遅延で実行がJSTの日付をまたいだ場合（例：月曜深夜→火曜0時台）に
+  // 別の日と判定されて余分に投稿される。月→木は72時間、木→月は96時間空くので、48時間なら正規の投稿は止めない。
+  const lastAt = history.reduce((m, h) => Math.max(m, new Date(h.postedAt).getTime() || 0), 0);
+  const hoursSince = lastAt ? (Date.now() - lastAt) / 3600000 : Infinity;
+  if (hoursSince < 48) {
+    console.log(`[${v.key}] 前回投稿から${hoursSince.toFixed(1)}時間 → スキップ（48時間ガード）`);
     return;
   }
 
@@ -116,7 +121,11 @@ async function postForVenue(v) {
   console.log(`[${v.key}] ✅ 投稿成功 [${pick.id}] 画像=${img ? img.rel : 'なし'} 残=${remaining}/${bank.length}`);
 }
 
-const active = cfg.venues.filter((v) => v.enabled !== false);
+// 契約終了日(until, JST)を過ぎた会場は自動で停止する。until の無い会場は影響を受けない。
+const expired = (v) => v.until && todayJST > v.until;
+cfg.venues.filter((v) => v.enabled !== false && expired(v))
+  .forEach((v) => console.log(`[${v.key}] 契約終了(${v.until})のため投稿を停止しています`));
+const active = cfg.venues.filter((v) => v.enabled !== false && !expired(v));
 console.log(`稼働会場: ${active.map((v) => v.key).join(', ') || '(なし)'}`);
 let ok = 0, fail = 0;
 for (const v of active) {

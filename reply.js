@@ -16,6 +16,8 @@ const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const cfg = read(path.join(DIR, 'reply-venues.json'));
 const tpl = read(path.join(DIR, 'reply-templates.json'));
 
+const jstDate = (ms) => new Date(ms + 9 * 3600 * 1000).toISOString().slice(0, 10);
+const todayJST = jstDate(Date.now());
 const MAX_REPLIES = Number(process.env.MAX_REPLIES || 15); // 1会場あたり1回の返信上限
 const STAR = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4, FIVE: 5 };
 
@@ -124,6 +126,8 @@ async function replyForVenue(v) {
 
 let totalR = 0, totalF = 0, fail = 0;
 for (const v of cfg.venues) {
+  // 契約終了日を過ぎた会場には返信しない
+  if (v.until && todayJST > v.until) { console.log(`[${v.key}] 契約終了(${v.until})のため返信を停止しています`); continue; }
   try {
     const { replies, flags } = await replyForVenue(v);
     totalR += replies; totalF += flags;

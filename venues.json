@@ -10,7 +10,8 @@
       "cta": {
         "top": "https://space.fivestar-wedding.com/primrose-okayama/?utm_source=google&utm_medium=maps&utm_campaign=meo",
         "fair": "https://primrose-okayama.fuwel.wedding/fair?utm_source=google&utm_medium=maps&utm_campaign=meo"
-      }
+      },
+      "until": "2026-12-09"
     },
     {
       "key": "verger",
@@ -20,7 +21,8 @@
       "cta": {
         "top": "https://space.fivestar-wedding.com/verger-kurashiki/?utm_source=google&utm_medium=maps&utm_campaign=meo",
         "fair": "https://verger-kurashiki.fuwel.wedding/fair?utm_source=google&utm_medium=maps&utm_campaign=meo"
-      }
+      },
+      "until": "2026-12-09"
     },
     {
       "key": "nd-yokohama",
@@ -30,7 +32,8 @@
       "cta": {
         "top": "https://space.fivestar-wedding.com/nd-yokohama/?utm_source=google&utm_medium=maps&utm_campaign=meo",
         "fair": "https://nd-yokohama.fuwel.wedding/fair?utm_source=google&utm_medium=maps&utm_campaign=meo"
-      }
+      },
+      "until": "2026-12-09"
     },
     {
       "key": "sanmarco",
@@ -40,7 +43,8 @@
       "cta": {
         "top": "https://space.fivestar-wedding.com/sanmarco-moji/?utm_source=google&utm_medium=maps&utm_campaign=meo",
         "fair": "https://space.fivestar-wedding.com/sanmarco-moji/fair/?utm_source=google&utm_medium=maps&utm_campaign=meo"
-      }
+      },
+      "until": "2026-12-09"
     },
     {
       "key": "angelica",
@@ -50,7 +54,8 @@
       "cta": {
         "top": "https://space.fivestar-wedding.com/nd-sakai/?utm_source=google&utm_medium=maps&utm_campaign=meo",
         "fair": "https://nd-sakai.fuwel.wedding/fair?utm_source=google&utm_medium=maps&utm_campaign=meo"
-      }
+      },
+      "until": "2026-12-09"
     },
     {
       "key": "mirabell",
