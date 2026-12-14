@@ -862,5 +862,11 @@
     "rating": 4,
     "repliedAt": "2026-12-10T02:01:09.416Z",
     "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqmHAAuMN63U19PwS2EufeqbB3FYV67KysAdJQJAl9Bf66ivW67KX3duzpmiWb07I72mROr7xQ",
+    "rating": 5,
+    "repliedAt": "2026-12-14T17:32:26.521Z",
+    "template": "positive"
   }
 ]
