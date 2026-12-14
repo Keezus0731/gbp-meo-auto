@@ -342,5 +342,13 @@
     "type": "top",
     "image": "small/small-03.jpg",
     "recycled": true
+  },
+  {
+    "id": "a-top-hospitality-planner",
+    "postedAt": "2026-12-14T01:00:59.243Z",
+    "theme": "hospitality",
+    "type": "top",
+    "image": "hospitality/hospitality-exp20270430-03.jpg",
+    "recycled": true
   }
 ]

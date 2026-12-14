@@ -382,5 +382,13 @@
     "type": "fair",
     "image": "chapel/chapel-04.jpg",
     "recycled": true
+  },
+  {
+    "id": "sm-fair-venezia-view",
+    "postedAt": "2026-12-14T01:00:57.321Z",
+    "theme": "venue",
+    "type": "fair",
+    "image": "venue/venue-01.jpg",
+    "recycled": true
   }
 ]
