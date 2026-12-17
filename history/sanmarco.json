@@ -390,5 +390,13 @@
     "type": "fair",
     "image": "venue/venue-01.jpg",
     "recycled": true
+  },
+  {
+    "id": "sm-fair-quick60",
+    "postedAt": "2026-12-17T01:00:44.048Z",
+    "theme": "hospitality",
+    "type": "fair",
+    "image": "hospitality/hospitality-02.jpg",
+    "recycled": true
   }
 ]
