@@ -1571,5 +1571,29 @@
     "rating": 5,
     "repliedAt": "2026-12-18T08:22:38.534Z",
     "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqkFM96JyJfjT8hbBqIbne4ejM3U1J9utdlawgIX4IAO9rFlb4meqvEVCyEl7Q6uTB7dT5ljHA",
+    "rating": 5,
+    "repliedAt": "2026-12-19T02:01:10.469Z",
+    "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqlF2a7cUCkzRhHxu2VsccIwHQf8PjNTXMBS5Un81-_WJ0jCoT3GMetK8HduBDL8NXciVJz-sg",
+    "rating": 5,
+    "repliedAt": "2026-12-19T02:01:11.262Z",
+    "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqla-DKOdmNXRV2N3-K3tyRSxL5GhkHinbIVcZNXqasdFGX27lQBon_A67VbQf7vOfPovSD15w",
+    "rating": 5,
+    "repliedAt": "2026-12-19T02:01:11.972Z",
+    "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqlZZJXJkAbttqgI8yPoecnMBP8h19KrieToqF7T627V2VXLEM276W0R3EjRDhdIFZVBWm4Xow",
+    "rating": 5,
+    "repliedAt": "2026-12-19T02:01:12.679Z",
+    "template": "positive"
   }
 ]
