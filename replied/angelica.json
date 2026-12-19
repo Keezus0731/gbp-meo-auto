@@ -1595,5 +1595,17 @@
     "rating": 5,
     "repliedAt": "2026-12-19T02:01:12.679Z",
     "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOql0b4gELj9hr3ysn7vFBDQQEww6WzMkvK3NTcZJ9QXx1U330CzEM7zGXluxFtCrEGADecgngw",
+    "rating": 5,
+    "repliedAt": "2026-12-19T10:49:20.770Z",
+    "template": "positive"
+  },
+  {
+    "reviewId": "AbFvOqllyT8LDLmWgNo-ockyrlnCpbyntyx8RXsfxCNTzyQFPVOPANxko986lOYhy1AGfkbkJi3D",
+    "rating": 5,
+    "repliedAt": "2026-12-19T10:49:21.426Z",
+    "template": "positive"
   }
 ]
