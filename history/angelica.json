@@ -358,5 +358,13 @@
     "type": "top",
     "image": "venue/venue-01.jpg",
     "recycled": true
+  },
+  {
+    "id": "a-fair-tasting",
+    "postedAt": "2026-12-21T01:00:50.240Z",
+    "theme": "food",
+    "type": "fair",
+    "image": "food/food-04.jpg",
+    "recycled": true
   }
 ]
