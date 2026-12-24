@@ -366,5 +366,13 @@
     "type": "fair",
     "image": "food/food-04.jpg",
     "recycled": true
+  },
+  {
+    "id": "a-fair-dress-try",
+    "postedAt": "2026-12-24T01:00:50.068Z",
+    "theme": "dress",
+    "type": "fair",
+    "image": "dress/dress-exp20270430-05.jpg",
+    "recycled": true
   }
 ]

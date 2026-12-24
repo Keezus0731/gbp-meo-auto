@@ -406,5 +406,13 @@
     "type": "fair",
     "image": "hospitality/hospitality-01.jpg",
     "recycled": true
+  },
+  {
+    "id": "sm-fair-weekday",
+    "postedAt": "2026-12-24T01:00:48.090Z",
+    "theme": "hospitality",
+    "type": "fair",
+    "image": "hospitality/hospitality-02.jpg",
+    "recycled": true
   }
 ]
